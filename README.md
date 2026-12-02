@@ -25,3 +25,44 @@ You need `gcc` and the **SDL2 development library** installed.
 ```bash
 sudo apt update
 sudo apt install build-essential libsdl2-dev
+
+
+## Build & Run
+
+    Clone the repository:
+
+    git clone [https://github.com/VinujaP9500/Chip-8-Emulator.git](https://github.com/Vinujap9500/Chip-8-Emulator.git)
+    cd Chip-8-Emulator
+
+    Compile the source code:
+    
+    gcc main.c chip8.c -lSDL2 -o chip8
+
+    Run a .ch8 ROM:
+    
+    ./chip8 Games/dinorun.ch8
+
+    (Note: ROM files are not included in this repository. Public domain and homebrew CHIP-8 ROMs can be found in the CHIP-8 Archive.)
+
+## Controls
+
+The original 16-key CHIP-8 hexadecimal keypad is mapped to the left side of a QWERTY keyboard:
+
+    
+    CHIP-8 Keypad	   Keyboard Key
+    1 2 3 C	         1 2 3 4
+    4 5 6 D	         Q W E R
+    7 8 9 E	         A S D F
+    A 0 B F	         Z X C V
+
+## Project Structure
+
+├── main.c       # SDL2 window/renderer setup, 60Hz main loop, and input polling
+├── chip8.h      # CPU struct definition and function prototypes
+├── chip8.c      # Memory initialization, ROM loader, and fetch-decode-execute cycle
+└── README.md    # Project documentation
+
+## Future Improvements
+
+Add SDL2 audio callback to generate a square-wave beep when sound_timer > 0.
+Add a CLI flag to dynamically adjust CPU cycles-per-frame for older 1970s ROMs vs. modern Octo ROMs.
