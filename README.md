@@ -57,10 +57,10 @@ The original 16-key CHIP-8 hexadecimal keypad is mapped to the left side of a QW
 
 ## Project Structure
 
-├── main.c       # SDL2 window/renderer setup, 60Hz main loop, and input polling
-├── chip8.h      # CPU struct definition and function prototypes
-├── chip8.c      # Memory initialization, ROM loader, and fetch-decode-execute cycle
-└── README.md    # Project documentation
+* `main.c` — SDL2 window/renderer setup, 60Hz main loop, and input polling
+* `chip8.h` — CPU struct definition and function prototypes
+* `chip8.c` — Memory initialization, ROM loader, and fetch-decode-execute cycle
+* `README.md` — Project documentation
 
 ## Future Improvements
 
