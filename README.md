@@ -42,7 +42,7 @@ sudo apt install build-essential libsdl2-dev
 ```bash    
     ./chip8 Games/dinorun.ch8
 ```
-    * (Note: ROM files are not included in this repository. Public domain and homebrew CHIP-8 ROMs can be found in the CHIP-8 Archive.)
+    (Note: ROM files are not included in this repository. Public domain and homebrew CHIP-8 ROMs can be found in the CHIP-8 Archive.)
 
 ## Controls
 
