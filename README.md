@@ -30,18 +30,18 @@ sudo apt install build-essential libsdl2-dev
 ## Build & Run
 
 **Clone the repository:**
-
+```bash
     git clone [https://github.com/VinujaP9500/Chip-8-Emulator.git](https://github.com/Vinujap9500/Chip-8-Emulator.git)
     cd Chip-8-Emulator
-
+```
 **Compile the source code:**
-    
+```bash
     gcc main.c chip8.c -lSDL2 -o chip8
-
+```
 **Run a .ch8 ROM:**
-    
+```bash    
     ./chip8 Games/dinorun.ch8
-
+```
     (Note: ROM files are not included in this repository. Public domain and homebrew CHIP-8 ROMs can be found in the CHIP-8 Archive.)
 
 ## Controls
