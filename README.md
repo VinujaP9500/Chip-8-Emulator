@@ -25,7 +25,7 @@ You need `gcc` and the **SDL2 development library** installed.
 ```bash
 sudo apt update
 sudo apt install build-essential libsdl2-dev
-
+```
 
 ## Build & Run
 
